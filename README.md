@@ -20,6 +20,20 @@ This repository publishes the ready-to-use builds. Source code is not included.
 - No internet connection is required for normal use
 - No ads and no third-party analytics
 
+## Screenshots
+
+![Adding a backup rule: source, destination, and when to copy](docs/screenshots/add-backup-rule.png)
+
+Adding a backup rule: source, destination, and when to copy.
+
+![The rules list, with last-run status](docs/screenshots/backup-rules.png)
+
+The rules list, with last-run status.
+
+![The operation log](docs/screenshots/operation-log.png)
+
+The operation log.
+
 ## Download
 
 Get version **1.0.0** from the [Releases](https://github.com/tiacorp00/TIA-Backup-Manager/releases/tag/v1.0.0) page:
