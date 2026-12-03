@@ -1,0 +1,76 @@
+Privacy Policy — TIA Backup
+
+Effective date: November 15, 2026
+
+Rights holder and operator: Copyright © 2026 TIA Corporation Global Technology Systems, Toporov Igor Aleksandrovich.
+
+1. General
+
+This Policy describes what data the TIA Backup application processes when installed and used on your Windows computer.
+
+By using the application, you confirm that you have read this Policy.
+
+The current version is always available inside the app: Settings → Privacy policy, and in the file legal\privacy_policy.en.txt next to the program.
+
+2. Data we do NOT collect
+
+TIA Backup is a local application. We do not request or collect on the developer’s servers:
+
+• full name, passport, address, phone, e-mail;
+• geolocation;
+• contents of your files and folders;
+• the list of backup rules;
+• application logs;
+• launch history or device identifiers for analytics.
+
+There is no advertising, no third-party analytics (AppMetrica, MyTracker, etc.), and no hidden data transmission to the internet.
+
+3. Data stored only on your computer
+
+The application stores locally (usually in the data\ folder next to the program or in the install directory):
+
+• backup rules: “from” path, “to” path, schedule, name, last-run status;
+• interface settings (tray, autostart, notifications, language);
+• acceptance of this Policy;
+• a text log of backup operations (backup.log) for local diagnostics.
+
+This data does not leave your computer unless you copy or send it yourself.
+
+4. What the application does with files
+
+According to your rules, the application copies selected folders to the folders or drives you specify. Copying is performed with Windows tools (including robocopy) or built-in file copy.
+
+The developer does not receive access to the contents of the files being copied.
+
+5. Autostart and Windows system features
+
+If you enable “Start with Windows”, the application writes its path to the current user’s Windows startup (registry HKCU\...\Run). This is required for “after startup” and scheduled backups.
+
+For “before shutdown”, the application may react to Windows session ending and attempt a backup before exit. This runs only for rules you enabled yourself.
+
+The application does not require administrator rights for normal use and does not install drivers or kernel services.
+
+6. Internet
+
+Internet access is not required for core operation. The application does not send your data to TIA Corporation servers.
+
+7. Sharing with third parties
+
+We do not sell or share your data with third parties because we do not collect it centrally.
+
+8. Retention and deletion
+
+Local settings and the log remain until you delete the data\ folder or uninstall the application. When uninstalling via the installer, the data\ folder may be kept (so rules are not lost); delete it manually if you wish.
+
+9. Security
+
+We aim for a simple, transparent architecture without hidden modules. Download the application only from a trusted source of the rights holder and, when possible, use a signed installer.
+
+10. Changes to this Policy
+
+We may update this Policy. The effective date is shown at the top. Material changes are reflected in the application (this text).
+
+11. Contact
+
+For privacy and TIA Backup questions, contact the rights holder:
+TIA Corporation Global Technology Systems / Toporov Igor Aleksandrovich.
