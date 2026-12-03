@@ -1,4 +1,4 @@
-MIT License
+MIT License (with Attribution requirement)
 
 Copyright (c) 2026 TIA Corporation Global Technology Systems, Toporov Igor Aleksandrovich
 
@@ -11,6 +11,8 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+Attribution requirement: Any product, project, website, or publication that uses, includes, or is derived from this Software, in whole or in part, must give visible credit to the original author: "TIA Backup by TIA Corporation Global Technology Systems, Toporov Igor Aleksandrovich — https://github.com/tiacorp00/TIA-Backup-Manager". The credit must appear in the documentation, the About/credits screen, or the project README, and must be reasonably visible to end users.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

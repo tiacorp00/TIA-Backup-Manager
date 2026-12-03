@@ -90,6 +90,12 @@ The full policy is in the app (**Settings → Privacy policy**) and in `app/lega
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE). You are free to use, copy, modify, and distribute it, including for commercial purposes, subject to the license terms.
+This project is licensed under the [MIT License (with Attribution requirement)](LICENSE). You are free to use, copy, modify, and distribute it, including for commercial purposes, subject to the license terms.
+
+Anyone who uses the code or the program, in whole or in part, must give visible credit:
+
+> TIA Backup by TIA Corporation Global Technology Systems, Toporov Igor Aleksandrovich — https://github.com/tiacorp00/TIA-Backup-Manager
+
+The credit must appear in the documentation, the About/credits screen, or the project README, and must be reasonably visible to end users. See the [LICENSE](LICENSE) file for the full terms.
 
 Copyright © 2026 TIA Corporation Global Technology Systems, Toporov Igor Aleksandrovich
