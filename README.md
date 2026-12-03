@@ -22,7 +22,7 @@ This repository publishes the ready-to-use builds. Source code is not included.
 
 ## Download
 
-Get version **1.0.8** from the [Releases](https://github.com/tiacorp00/TIA-Backup-Manager/releases/tag/v1.0.8) page:
+Get version **1.0.0** from the [Releases](https://github.com/tiacorp00/TIA-Backup-Manager/releases/tag/v1.0.0) page:
 
 | File | What it is |
 | --- | --- |
